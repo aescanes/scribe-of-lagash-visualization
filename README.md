@@ -3,18 +3,32 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Minimum Obsidian version](https://img.shields.io/badge/obsidian-%E2%89%A51.10.0-8b6cef)
 
-An [Obsidian](https://obsidian.md) plugin that helps writers **visualize** their
-chapters and scenes and **plot** their story ahead of writing it. It is part of
-the **Scribe of Lagash** series, a set of independent, focused tools for
-planning and writing stories in Obsidian.
+See the shape of your story in [Obsidian](https://obsidian.md): every chapter and scene as a card you can arrange, group and plan ahead.
 
-<img src="docs/images/storylines-view.png" alt="StoryLines view">
+<img src="docs/images/visualization-demo.gif" alt="Moving a scene to another story line, then switching between views">
 
-- **Visualize** what you have written and planned: see every chapter and scene as a card,
-  arranged on your own lines, or grouped by character, location or in-story
-  date.
-- **Plot** what comes next: plan the story in a Story Outline, edit it as a
-  matrix, and turn planned rows into real notes with a click.
+- **Drag scenes between story lines** for your main plot, subplots and flashbacks
+- **Switch views** to see your story by character, location or in-story date
+- **Plan before you write**: planned scenes become real notes with one click
+- **Your prose stays yours**: it never edits a note you already wrote
+
+Part of the [Scribe of Lagash](https://aescanes.github.io/scribe-of-lagash-website/) series for writers, along with [Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats) and [Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus). Use one, or all three together.
+
+## Try it first
+
+**Want to try it first?** Download the [demo vault](https://github.com/aescanes/scribe-of-lagash-demo-vault/releases/latest/download/scribe-of-lagash-demo-vault.zip): *Alice in Wonderland*, already set up with all three Scribe of Lagash plugins. Unzip it and choose **Open folder as vault** in Obsidian.
+
+## Installation
+
+Requires Obsidian ≥1.10.0.
+
+You can install it from the
+[community plugins page](https://community.obsidian.md/plugins/scribe-of-lagash-visualization),
+or download `main.js`, `manifest.json`, and `styles.css` from the
+[latest release](https://github.com/aescanes/scribe-of-lagash-visualization/releases/latest)
+and copy them into `<vault>/.obsidian/plugins/scribe-of-lagash-visualization/`.
+
+## How it works with your notes
 
 This plugin doesn't own your prose: chapters and scenes are just regular notes
 in your vault. Point the plugin at the folder that holds a story and it
@@ -33,50 +47,6 @@ while it is still empty); and a new chapter or scene note when you click a
 planned card from the outline; the Plot matrix also edits the cells of the Story Outline you
 click. The Characters, Locations and Chronological views are derived
 from your notes and save nothing.
-
-## Thank you
-
-If this plugin helps your writing, you can support its development
-[buying me a coffee on Ko-fi](https://ko-fi.com/O3J528W3FZ)
-
-<div align="left">
-
-[![Buy me a coffee](assets/images/buy-me-a-coffee.png)](https://ko-fi.com/O3J528W3FZ)
-
-</div>
-
-## Installation
-
-Requires Obsidian ≥1.10.0.
-
-You can install it from the
-[community plugins page](https://community.obsidian.md/plugins/scribe-of-lagash-visualization),
-or download `main.js`, `manifest.json`, and `styles.css` from the
-[latest release](https://github.com/aescanes/scribe-of-lagash-visualization/releases/latest)
-and copy them into `<vault>/.obsidian/plugins/scribe-of-lagash-visualization/`.
-
-## Scribe of Lagash Plugins
-
-**Scribe of Lagash** is a series of independent, single-concern Obsidian
-plugins for planning and writing stories:
-
-- **[Scribe of Lagash - Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization)** ([github repository](https://github.com/aescanes/scribe-of-lagash-visualization)) —
-  helps writers visualize their chapters and scenes.
-- **[Scribe of Lagash - Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats)** ([github repository](https://github.com/aescanes/scribe-of-lagash-goals-stats)) —
-  helps writers set goals and see detailed statistics for their story.
-- **[Scribe of Lagash - Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus)** ([github repository](https://github.com/aescanes/scribe-of-lagash-focus)) —
-  helps writers focus on their work and remove distractions.
-
-Each plugin works fine on its own, and none requires another, but they are
-designed to complement each other and work best together.
-
-Learn more about the series on the
-[Scribe of Lagash website](https://aescanes.github.io/scribe-of-lagash-website/).
-
-### About the name
-
-"Scribe" is the writer at the center of every plugin in the series, and
-"Lagash" nods to _Nippur de Lagash_, the classic Argentine comic.
 
 ## Features
 
@@ -347,7 +317,7 @@ example `Scene` right after `Chapter`). Existing columns and your text are never
 delete comes back the next time the file is read.
 
 List the people in a chapters/scenes under `Characters`
-(comma-separated, e.g. `Harry, Ron, Hermione`) to enable the **Characters view**:
+(comma-separated, e.g. `Alice, Hatter, March Hare`) to enable the **Characters view**:
 each name becomes a line showing the chapters/scenes it appears in. `Locations`
 does the same for the **Locations view**. Add a `Date` column (see the
 [Chronological view](#chronological-view) for the accepted forms) to place
@@ -412,6 +382,36 @@ scribe-note-locations: [Riverside Tavern]
 scribe-note-status: draft
 ---
 ```
+
+## Scribe of Lagash Plugins
+
+**Scribe of Lagash** is a series of independent, single-concern Obsidian
+plugins for planning and writing stories:
+
+- **[Scribe of Lagash - Visualization](https://community.obsidian.md/plugins/scribe-of-lagash-visualization)** ([github repository](https://github.com/aescanes/scribe-of-lagash-visualization)) —
+  helps writers visualize their chapters and scenes.
+- **[Scribe of Lagash - Goals and Stats](https://community.obsidian.md/plugins/scribe-of-lagash-goals-stats)** ([github repository](https://github.com/aescanes/scribe-of-lagash-goals-stats)) —
+  helps writers set goals and see detailed statistics for their story.
+- **[Scribe of Lagash - Focus](https://community.obsidian.md/plugins/scribe-of-lagash-focus)** ([github repository](https://github.com/aescanes/scribe-of-lagash-focus)) —
+  helps writers focus on their work and remove distractions.
+
+Each plugin works fine on its own, and none requires another, but they are
+designed to complement each other and work best together.
+
+Learn more about the series on the
+[Scribe of Lagash website](https://aescanes.github.io/scribe-of-lagash-website/).
+
+### About the name
+
+"Scribe" is the writer at the center of every plugin in the series, and
+"Lagash" nods to _Nippur de Lagash_, the classic Argentine comic.
+
+## Support
+
+If this plugin helps your writing, you can support its development by
+[buying me a coffee on Ko-fi](https://ko-fi.com/O3J528W3FZ).
+
+[![Buy me a coffee](https://raw.githubusercontent.com/aescanes/scribe-of-lagash-visualization/main/assets/images/buy-me-a-coffee.png)](https://ko-fi.com/O3J528W3FZ)
 
 ## Development
 

@@ -5,6 +5,22 @@ is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- README: a demo GIF at the top, in place of the first screenshot.
+- README: a "Try it first" section with a link to download the demo vault, *Alice
+  in Wonderland*, set up with all three Scribe of Lagash plugins.
+
+### Changed
+- README: reorganized so the demo, the main features and the installation steps
+  come first. The intro is shorter, a new feature list follows the demo, and the
+  series and support sections now come after the documentation.
+- README: the explanation of what the plugin reads and writes has its own
+  section, "How it works with your notes".
+- README: "Thank you" is now called "Support", and its Ko-fi image uses an
+  absolute URL so it also shows outside GitHub.
+- README: the `Characters` example uses names from *Alice in Wonderland*, like
+  the demo vault.
+
 ## [1.1.0](https://github.com/aescanes/scribe-of-lagash-visualization/releases/tag/1.1.0) - 2026-10-24
 
 ### Added
